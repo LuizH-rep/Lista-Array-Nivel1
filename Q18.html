@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<script>
+    let num = []
+
+    let M2 = []
+    let M3 = []
+    let M23 = []
+
+for(let i = 0; i<7; i++){
+
+    num[i]=Number(prompt("Digite um numero"))
+
+    if((num[i]%2)===0 && (num[i]%3)!==0 ){
+
+        M2.push(num[i])
+
+    }
+    else if((num[i]%3)===0 && (num[i]%2)!==0){
+            M3.push(num[i])
+
+    }
+
+    else if((num[i]%3)===0 && (num[i]%2)===0){
+          M23.push(num[i])
+
+    }
+
+}
+
+console.log("Esses numeros são os multiplos de 2:"+M2)
+console.log("Esses numeros são os multiplos de 3:"+M3)
+console.log("Esses numeros são os multiplos de 2 e 3:"+M23)
+
+</script>
+
+</body>
+</html>
